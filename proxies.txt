@@ -1,0 +1,9 @@
+# Файл прокси-серверов
+# Формат: протокол://логин:пароль@хост:порт
+# Или: протокол://хост:порт (если без авторизации)
+
+http://username:password@proxy1.example.com:8080
+http://username:password@proxy2.example.com:3128
+https://user:pass@proxy3.example.com:8080
+
+# Удалите эти примеры и добавьте свои реальные прокси

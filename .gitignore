@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Конфиденциальные данные
+.env
+*.csv
+data/registered_accounts.csv
+data/registration_stats.json
+data/backup/
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+temp/
+*.tmp
+screenshots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

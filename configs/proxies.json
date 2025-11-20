@@ -1,0 +1,20 @@
+[
+  {
+    "http": "http://username:password@proxy1.example.com:8080",
+    "https": "https://username:password@proxy1.example.com:8080",
+    "country": "ru",
+    "provider": "your_proxy_provider"
+  },
+  {
+    "http": "http://user123:pass456@192.168.1.100:3128",
+    "https": "https://user123:pass456@192.168.1.100:3128",
+    "country": "ru", 
+    "provider": "local"
+  },
+  {
+    "http": "http://45.76.102.33:8080",
+    "https": "https://45.76.102.33:8080",
+    "country": "de",
+    "provider": "free"
+  }
+]

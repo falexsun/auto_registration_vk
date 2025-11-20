@@ -1,0 +1,17 @@
+{
+  "total_accounts": 1000,
+  "max_workers": 2,
+  "delays": {
+    "min_delay": 60,
+    "max_delay": 180
+  },
+  "timeouts": {
+    "sms_timeout": 180,
+    "page_timeout": 30
+  },
+  "browser": {
+    "headless": false,
+    "window_width": 1920,
+    "window_height": 1080
+  }
+}
